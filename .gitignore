@@ -1,0 +1,43 @@
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+.ENV/
+.python-version
+
+# Configurações e variáveis de ambiente
+.env
+.env.local
+.env.*
+!.env.example
+
+# Cache e arquivos temporários do Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# Diretórios de build e pacotes
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testes e coverage
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+
+# Configurações de IDE/editors
+.vscode/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Docker 
+docker-compose.override.yml

@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic-settings
+python-dotenv
+motor
+pytest
+pytest-cov
+httpx

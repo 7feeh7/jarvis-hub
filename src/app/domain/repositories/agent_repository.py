@@ -1,0 +1,6 @@
+from typing import Protocol, Optional
+from app.domain.entities.agent import Agent
+
+class AgentRepository(Protocol):
+    async def find_by_name_and_company(self, agent_name: str, company_name: str) -> Optional[Agent]: ...
+    async def insert(self, agent: Agent) -> Agent: ...
